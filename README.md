@@ -1,4 +1,4 @@
-# SystemDesignHub
+# SystemDesign
 
 A modern system design learning platform built with React and Tailwind CSS.
 
